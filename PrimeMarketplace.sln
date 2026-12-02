@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrimeMarketplace.Api", "PrimeMarketplace.Api\PrimeMarketplace.Api.csproj", "{0BB35CE6-0416-4FCD-963A-130B882A19B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrimeMarketplace.Wpf", "PrimeMarketplace.Wpf\PrimeMarketplace.Wpf.csproj", "{BE4F8BE7-692C-43E5-980D-939C6CD33304}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BB35CE6-0416-4FCD-963A-130B882A19B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BB35CE6-0416-4FCD-963A-130B882A19B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BB35CE6-0416-4FCD-963A-130B882A19B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BB35CE6-0416-4FCD-963A-130B882A19B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE4F8BE7-692C-43E5-980D-939C6CD33304}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE4F8BE7-692C-43E5-980D-939C6CD33304}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE4F8BE7-692C-43E5-980D-939C6CD33304}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE4F8BE7-692C-43E5-980D-939C6CD33304}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C8A7477-2077-4CFB-AD7B-332DD6994D9C}
+	EndGlobalSection
+EndGlobal
