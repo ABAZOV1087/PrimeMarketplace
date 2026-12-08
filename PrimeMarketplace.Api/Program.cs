@@ -19,6 +19,9 @@ builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<ICatalogService, CatalogService>();
+builder.Services.AddScoped<IOrderAndCartService, OrderAndCartService>();
+
 
 var jwtKey = builder.Configuration["Jwt:Key"] ?? "PrimeMarketplaceSuperSecretKey1234567890";
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
