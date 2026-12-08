@@ -1,0 +1,29 @@
+﻿<Window x:Class="PrimeMarketplace.Wpf.Views.AuthWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Prime Marketplace — Вход и регистрация" Height="420" Width="400"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <TabControl Margin="15">
+        <TabItem Header="Вход">
+            <StackPanel Margin="15" VerticalAlignment="Center">
+                <TextBlock Text="Логин" Margin="0,0,0,5"/>
+                <TextBox x:Name="LoginBox" Height="30" Padding="5"/>
+                <TextBlock Text="Пароль" Margin="0,10,0,5"/>
+                <PasswordBox x:Name="PasswordBox" Height="30" Padding="5"/>
+                <Button Content="Войти" Height="36" Margin="0,20,0,0" Click="LoginButton_Click"/>
+                <Button Content="Продолжить как гость" Height="32" Margin="0,10,0,0" Click="GuestButton_Click"/>
+            </StackPanel>
+        </TabItem>
+        <TabItem Header="Регистрация">
+            <StackPanel Margin="15" VerticalAlignment="Center">
+                <TextBlock Text="Логин" Margin="0,0,0,5"/>
+                <TextBox x:Name="RegLoginBox" Height="30" Padding="5"/>
+                <TextBlock Text="Пароль" Margin="0,10,0,5"/>
+                <PasswordBox x:Name="RegPasswordBox" Height="30" Padding="5"/>
+                <TextBlock Text="Повтор пароля" Margin="0,10,0,5"/>
+                <PasswordBox x:Name="RegConfirmBox" Height="30" Padding="5"/>
+                <Button Content="Зарегистрироваться" Height="36" Margin="0,20,0,0" Click="RegisterButton_Click"/>
+            </StackPanel>
+        </TabItem>
+    </TabControl>
+</Window>
